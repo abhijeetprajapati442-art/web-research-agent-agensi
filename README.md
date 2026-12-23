@@ -1,43 +1,88 @@
-# Web Research Agent
+Web Research Agent
 
-An AI-powered web research project built with Python, Google Gemini and SerpAPI.
-
-Overview
-
-Web Research Agent demonstrates how an LLM can use function calling to decide when external web searches are needed.
-
-It combines conversational context with search capabilities to help answer questions requiring current information.
+An AI-powered web research agent built with Python, Google Gemini and SerpAPI. It uses function calling to search the web when external information is needed and maintains conversational context.
 
 Features
 
 - Google Gemini integration
-- Function calling
-- SerpAPI web search
-- Conversational context
-- Search-based responses
-- Python implementation
+- Function calling for web search
+- Google Search results through SerpAPI
+- Conversational context using Gemini chat sessions
+- Search-result extraction and processing
+- Terminal-based chat interface
+- Loading animation and basic retry handling
 
 Technologies
 
 - Python
-- Google Gemini API
+- Google GenAI SDK
 - SerpAPI
 - python-dotenv
 
+Project Structure
+
+web-research-agent-agensi/
+│
+├── AI_Agent.py
+├── SKILL.md
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── README.md
+
+Requirements
+
+- Python 3.10 or newer
+- Gemini API key
+- SerpAPI key
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/abhijeetprajapati442-art/web-research-agent-agensi.git
+
+Navigate into the project:
+
+cd web-research-agent-agensi
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Configuration
+
+Create a ".env" file in the project directory using ".env.example" as a template.
+
+Add your API credentials:
+
+GEMINI_API_KEY=your_gemini_api_key
+SERPAPI_KEY=your_serpapi_api_key
+
+Never commit your actual ".env" file or expose API credentials.
+
+Usage
+
+Run the agent:
+
+python AI_Agent.py
+
+Start asking questions in the terminal. Type "exit" to end the session.
+
 Original Project
 
-The original Python implementation is available here:
+This repository packages and documents the original implementation:
 
-https://github.com/abhijeetprajapati442-art/Web-search-LLM-agent
+"Web Search LLM Agent" (https://github.com/abhijeetprajapati442-art/Web-search-LLM-agent)
 
 Security
 
-Never publish API keys, passwords or ".env" files.
-
-Use ".env.example" as a configuration template.
+- Keep API keys private.
+- Use ".env" for local credentials.
+- Keep ".env" excluded from Git commits.
 
 Author
 
 Abhijeet Prajapati
 
-GitHub: https://github.com/abhijeetprajapati442-art
+"GitHub Profile" (https://github.com/abhijeetprajapati442-art)
